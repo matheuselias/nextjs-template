@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`<Main /> should render the heading 1`] = `
+<main
+  class="bg-test flex h-full w-full flex-col items-center justify-center p-8 text-center text-white"
+>
+  <img
+    alt=""
+    class="mb-5 w-3xs"
+    src="/img/logo.svg"
+  />
+  <h1
+    class="text-2xl"
+  >
+    React Avançado
+  </h1>
+  <h2
+    class="text-x1 font-normal"
+  >
+    Typscript, ReactJS, NextJS e Styled Components
+  </h2>
+  <img
+    alt="Un desenvolvedor de frente para uma tela com código"
+    class="mt-8 w-[300px]"
+    src="/img/hero-illustration.svg"
+  />
+</main>
+`;
